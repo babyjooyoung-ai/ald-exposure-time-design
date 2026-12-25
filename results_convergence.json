@@ -1,0 +1,106 @@
+[
+ {
+  "prec": "TMA",
+  "N": 100,
+  "t_min": 0.09538765834528191,
+  "bottom_cov_at_0p2s": 0.9999623070585119,
+  "rel_diff_vs_N100": 0.0
+ },
+ {
+  "prec": "TMA",
+  "N": 150,
+  "t_min": 0.09538765834528191,
+  "bottom_cov_at_0p2s": 0.9999623043444436,
+  "rel_diff_vs_N100": 0.0
+ },
+ {
+  "prec": "TMA",
+  "N": 300,
+  "t_min": 0.09538765834528191,
+  "bottom_cov_at_0p2s": 0.9999623034605318,
+  "rel_diff_vs_N100": 0.0
+ },
+ {
+  "prec": "TMA",
+  "N": 600,
+  "t_min": 0.09538765834528191,
+  "bottom_cov_at_0p2s": 0.9999623069397576,
+  "rel_diff_vs_N100": 0.0
+ },
+ {
+  "prec": "H2O",
+  "N": 100,
+  "t_min": 0.20477611384151656,
+  "bottom_cov_at_0p2s": 0.946214541942201,
+  "rel_diff_vs_N100": 0.0
+ },
+ {
+  "prec": "H2O",
+  "N": 150,
+  "t_min": 0.20477611384151656,
+  "bottom_cov_at_0p2s": 0.9462144393553766,
+  "rel_diff_vs_N100": 0.0
+ },
+ {
+  "prec": "H2O",
+  "N": 300,
+  "t_min": 0.20477611384151656,
+  "bottom_cov_at_0p2s": 0.9462144754270725,
+  "rel_diff_vs_N100": 0.0
+ },
+ {
+  "prec": "H2O",
+  "N": 600,
+  "t_min": 0.20477611384151656,
+  "bottom_cov_at_0p2s": 0.946214432040754,
+  "rel_diff_vs_N100": 0.0
+ },
+ {
+  "prec": "TMA",
+  "case": "narrowed d=20nm AR80 worst",
+  "N": 100,
+  "t_min": 0.31427834185573444,
+  "bottom_cov_at_0p5s": 0.9993880510692789,
+  "rel_diff_vs_N100": 0.0
+ },
+ {
+  "prec": "TMA",
+  "case": "narrowed d=20nm AR80 worst",
+  "N": 300,
+  "t_min": 0.31427834185573444,
+  "bottom_cov_at_0p5s": 0.9993880524141934,
+  "rel_diff_vs_N100": 0.0
+ },
+ {
+  "prec": "TMA",
+  "case": "narrowed d=20nm AR80 worst",
+  "N": 600,
+  "t_min": 0.31427834185573444,
+  "bottom_cov_at_0p5s": 0.9993880530183465,
+  "rel_diff_vs_N100": 0.0
+ },
+ {
+  "prec": "H2O",
+  "case": "narrowed d=20nm AR80 worst",
+  "N": 100,
+  "t_min": 0.4774798822842378,
+  "bottom_cov_at_0p5s": 0.9579829373488324,
+  "rel_diff_vs_N100": 0.0
+ },
+ {
+  "prec": "H2O",
+  "case": "narrowed d=20nm AR80 worst",
+  "N": 300,
+  "t_min": 0.4774798822842378,
+  "bottom_cov_at_0p5s": 0.9579827909318979,
+  "rel_diff_vs_N100": 0.0
+ },
+ {
+  "prec": "H2O",
+  "case": "narrowed d=20nm AR80 worst",
+  "N": 600,
+  "t_min": 0.4774798822842378,
+  "bottom_cov_at_0p5s": 0.9579828093955522,
+  "rel_diff_vs_N100": 0.0
+ }
+]
